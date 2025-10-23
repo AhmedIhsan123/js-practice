@@ -14,3 +14,5 @@ let testArray2 = [1, 4, 5, 4, 3]; // 5
 
 // TODO: display the largest number in the array in the console
 console.log("q2:", findLargest(testArray2));
+
+export const result2 = findLargest(testArray2);

@@ -22,3 +22,8 @@ let testString2 = "hello"; // false
 
 // TODO: display the result of the test strings in the console
 console.log("q4:", checkPalindrome(testString), checkPalindrome(testString2));
+
+export const result4 = [
+	checkPalindrome(testString),
+	checkPalindrome(testString2),
+];

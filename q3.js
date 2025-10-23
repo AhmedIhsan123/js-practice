@@ -14,3 +14,5 @@ let testArray3 = [1, 2, 3, 4, 5, 1, 2, 3, 4, 5]; // [1, 2, 3, 4, 5]
 
 // TODO: display the array with duplicates removed in the console
 console.log("q3:", removeDuplicates(testArray3));
+
+export const result3 = removeDuplicates(testArray3);

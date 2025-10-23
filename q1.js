@@ -13,3 +13,6 @@ let testArray = [1, 2, 3, 4, 5]; // 15
 
 // TODO: display the sum of the array in the console
 console.log("q1:", sumArray(testArray));
+
+// Export the result
+export const result1 = sumArray(testArray);
